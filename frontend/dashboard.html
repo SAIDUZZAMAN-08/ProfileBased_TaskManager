@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="css/dash.css">
+
+</head>
+
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<div class="navbar">
+
+
+  <div class="profile" onclick="toggleProfile()">
+    <div class="avatar" id="avatarLetter">U</div>
+    <div>
+      <div style="font-size:12px; opacity:0.7;">Profile</div>
+      <div style="font-weight:bold;" id="navName">User</div>
+    </div>
+  </div>
+
+  <!-- LOGOUT RIGHT -->
+  <button class="logout-btn" onclick="logout()">Logout</button>
+
+</div>
+
+
+<div class="profile-box" id="profileBox">
+  <h4>Name</h4>
+  <p id="profileName">---</p>
+
+  <h4 style="margin-top:10px;">Email</h4>
+  <p id="profileEmail">---</p>
+
+  <h4 style="margin-top:10px;">Role</h4>
+  <p id="profileRole">---</p>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="container">
+
+  <h1 id="welcome">Dashboard</h1>
+
+  <div class="cards">
+
+    <div class="card" onclick="goToView('all')">
+       <h3>Total Tasks</h3>
+       <p id="totalTask">0</p>
+    </div>
+
+    <div class="card" onclick="goToView('completed')">
+        <h3>Completed</h3>
+        <p id="completedTask">0</p>
+    </div>
+
+    <div class="card" onclick="goToView('pending')">
+        <h3>Pending</h3>
+        <p id="pendingTask">0</p>
+    </div>
+
+  </div>
+
+   <div id="taskView"></div>
+
+  <button class="manage" onclick="goToTasks()">
+    ➕ Manage Tasks
+  </button>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>

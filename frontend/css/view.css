@@ -1,0 +1,131 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #000430;;
+  color: #fff;
+}
+
+/*  PAGE TITLE  */
+h2 {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 28px;
+  letter-spacing: 1px;
+}
+
+/*  CONTAINER  */
+#taskList {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* TASK CARD */
+#taskList div {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 18px 20px;
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+/* hover effect */
+#taskList div:hover {
+  transform: translateY(-4px);
+  background: rgba(255, 255, 255, 0.12);
+}
+
+/*  TASK TITLE  */
+#taskList h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #ffffff;
+}
+
+/* TASK TEXT */
+#taskList p {
+  margin: 6px 0;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+/*  STATUS BADGE  */
+.status {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 4px 10px;
+  font-size: 12px;
+  border-radius: 20px;
+  background: #2563eb;
+  color: white;
+}
+
+/* pending */
+.status.pending {
+  background: #f59e0b;
+}
+
+/* completed */
+.status.completed {
+  background: #22c55e;
+}
+
+.task-card {
+  position: relative;
+  padding: 18px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  margin-bottom: 15px;
+}
+
+/* Title */
+.task-title {
+  margin: 25px 0 10px; 
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+
+  overflow-wrap: break-word;
+}
+
+/* Deadline badge */
+.deadline-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  backdrop-filter: blur(8px);
+}
+
+/* Status */
+.status {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+/*  RESPONSIVE */
+@media (max-width: 600px) {
+  #taskList {
+    padding: 10px;
+  }
+
+  #taskList div {
+    padding: 15px;
+  }
+}
